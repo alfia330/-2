@@ -1,20 +1,25 @@
 ﻿using System;
-
-// Перечислимый тип: виды банковского счета
-enum AccountType
+enum University
 {
-    Current,   // текущий
-    Savings    // сберегательный
+    KGU,   
+    KAI,   
+    KHTI   
+}
+
+struct Worker
+{
+    public string Name;      
+    public University Uni;   
 }
 
 class Program
 {
     static void Main()
     {
-        // Переменная типа перечисления
-        AccountType type = AccountType.Savings;
-
-        // Вывод на печать
-        Console.WriteLine("Тип счета: " + type);
+        Worker worker;
+        worker.Name = "Иванов Иван";
+        worker.Uni = University.KAI;
+        Console.WriteLine("Имя: " + worker.Name);
+        Console.WriteLine("ВУЗ: " + worker.Uni);
     }
 }
