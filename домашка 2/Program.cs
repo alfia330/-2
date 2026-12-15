@@ -1,6 +1,4 @@
 ﻿using System;
-
-// Перечислимый тип: виды банковского счета
 enum AccountType
 {
     Current,   // текущий
